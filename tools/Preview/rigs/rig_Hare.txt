@@ -1,0 +1,99 @@
+PREFAB Hare scale (1.00, 1.00, 1.00) components [Transform,CapsuleCollider,Rigidbody,Character,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,AnimalAI,FootStep]
+capsule c=(0.00, 0.53, 0.00) r=0,4734152 h=1,05183 dir=1
+Hare p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  CapsuleCollider,Rigidbody,Character,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,AnimalAI,FootStep
+  EyePos p=(0,000,0,931,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  
+  Visual p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  Animator,LODGroup,CharacterAnimEvent,LevelEffects,AnimationEffect
+    Armature p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=100,00  
+      Root p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  
+        FrontLegTarget.l p=(0,169,0,471,0,005) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+        FrontLegTarget.r p=(-0,169,0,471,0,005) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+        Hips p=(0,000,0,182,0,377) X=(1,00,0,00,0,00) Y=(0,00,0,93,-0,37) Z=(0,00,0,37,0,93) ls=1,00  
+          BackUpperLeg.l p=(0,124,0,227,0,319) X=(0,96,-0,22,0,16) Y=(0,14,-0,09,-0,99) Z=(0,23,0,97,-0,06) ls=1,00  
+            BackLowerLeg.l p=(0,159,0,204,0,071) X=(0,94,-0,32,0,06) Y=(-0,28,-0,70,0,66) Z=(-0,17,-0,64,-0,75) ls=1,00  
+              BackFoot.l p=(0,090,0,033,0,233) X=(0,96,0,00,0,27) Y=(0,27,-0,05,-0,96) Z=(0,01,1,00,-0,05) ls=1,00  
+                BackToe.l p=(0,137,0,024,0,062) X=(0,97,-0,01,0,25) Y=(0,25,0,06,-0,97) Z=(-0,01,1,00,0,06) ls=1,00  
+          BackUpperLeg.r p=(-0,124,0,227,0,319) X=(0,96,0,22,-0,16) Y=(-0,14,-0,09,-0,99) Z=(-0,23,0,97,-0,06) ls=1,00  
+            BackLowerLeg.r p=(-0,159,0,204,0,071) X=(0,94,0,32,-0,06) Y=(0,28,-0,70,0,66) Z=(0,17,-0,64,-0,75) ls=1,00  
+              BackFoot.r p=(-0,090,0,033,0,233) X=(0,96,0,00,-0,27) Y=(-0,27,-0,05,-0,96) Z=(-0,01,1,00,-0,05) ls=1,00  
+                BackToe.r p=(-0,137,0,024,0,062) X=(0,97,0,01,-0,25) Y=(-0,25,0,06,-0,97) Z=(0,01,1,00,0,06) ls=1,00  
+          Spine p=(0,000,0,374,0,301) X=(1,00,0,00,0,00) Y=(0,00,0,92,-0,38) Z=(0,00,0,38,0,92) ls=1,00  
+            Spine1 p=(0,000,0,563,0,223) X=(1,00,0,00,0,00) Y=(0,00,0,44,-0,90) Z=(0,00,0,90,0,44) ls=1,00  
+              Spine2 p=(0,000,0,650,0,044) X=(1,00,0,00,0,00) Y=(0,00,-0,03,-1,00) Z=(0,00,1,00,-0,03) ls=1,00  
+                Neck p=(0,000,0,641,-0,228) X=(1,00,0,00,0,00) Y=(0,00,0,73,-0,69) Z=(0,00,0,69,0,73) ls=1,00  
+                  Head p=(0,000,0,742,-0,323) X=(1,00,0,00,0,00) Y=(0,00,0,84,-0,54) Z=(0,00,0,54,0,84) ls=1,00  
+                    Ear.l p=(0,052,0,887,-0,354) X=(0,92,-0,24,-0,30) Y=(0,36,0,78,0,51) Z=(0,11,-0,58,0,81) ls=1,00  
+                      ear1.l p=(0,122,1,036,-0,257) X=(0,92,-0,25,-0,31) Y=(0,39,0,71,0,59) Z=(0,07,-0,66,0,75) ls=1,00  
+                    Ear.r p=(-0,053,0,860,-0,357) X=(0,97,0,20,0,14) Y=(-0,24,0,80,0,54) Z=(0,00,-0,56,0,83) ls=1,00  
+                      ear1.r p=(-0,099,1,013,-0,253) X=(0,98,0,17,-0,13) Y=(-0,05,0,78,0,63) Z=(0,21,-0,61,0,77) ls=1,00  
+                Shoulder.l p=(0,040,0,710,-0,151) X=(0,87,0,43,-0,25) Y=(0,48,-0,59,0,65) Z=(0,13,-0,68,-0,72) ls=1,00  
+                  FrontUpperLeg.l p=(0,127,0,603,-0,034) X=(0,86,0,18,-0,48) Y=(0,29,-0,94,0,17) Z=(-0,42,-0,28,-0,86) ls=1,00  
+                    FrontLowerLeg.l p=(0,198,0,368,0,008) X=(0,86,0,12,-0,50) Y=(-0,27,-0,72,-0,64) Z=(-0,43,0,68,-0,59) ls=1,00  
+                      FrontFoot.l p=(0,085,0,067,-0,258) X=(1,00,0,00,0,00) Y=(0,00,-0,32,-0,95) Z=(0,00,0,95,-0,32) ls=1,00  
+                Shoulder.r p=(-0,040,0,710,-0,151) X=(0,87,-0,43,0,25) Y=(-0,48,-0,59,0,65) Z=(-0,13,-0,68,-0,72) ls=1,00  
+                  FrontUpperLeg.r p=(-0,127,0,603,-0,034) X=(0,86,-0,18,0,48) Y=(-0,29,-0,94,0,17) Z=(0,42,-0,28,-0,86) ls=1,00  
+                    FrontLowerLeg.r p=(-0,198,0,368,0,008) X=(0,86,-0,12,0,50) Y=(0,27,-0,72,-0,64) Z=(0,43,0,68,-0,59) ls=1,00  
+                      FrontFoot.r p=(-0,085,0,067,-0,258) X=(1,00,0,00,0,00) Y=(0,00,-0,32,-0,95) Z=(0,00,0,95,-0,32) ls=1,00  
+          Tail p=(0,000,0,112,0,286) X=(1,00,0,00,0,00) Y=(0,00,-0,90,0,44) Z=(0,00,-0,44,-0,90) ls=1,00  
+    Hare p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+SMR Hare mesh=Hare verts=1808 readable=False root=Root bones=30 mats=Hare_mat:Custom/Creature
+  bones: Root Hips Spine Spine1 Spine2 Neck Head Ear.l ear1.l Ear.r ear1.r Shoulder.l FrontUpperLeg.l FrontLowerLeg.l FrontFoot.l Shoulder.r FrontUpperLeg.r FrontLowerLeg.r FrontFoot.r BackUpperLeg.l BackLowerLeg.l BackFoot.l BackToe.l BackUpperLeg.r BackLowerLeg.r BackFoot.r BackToe.r Tail FrontLegTarget.l FrontLegTarget.r
+DEATH fx_hare_death enabled=True inheritScale=False scale=False attach=False
+DEATH Hare_ragdoll enabled=True inheritScale=False scale=False attach=False
+  ragdoll comps [Transform,Animator,ZNetView,Ragdoll]
+  rend Hare SkinnedMeshRenderer mats=Hare_mat
+  joint BackUpperLeg.l -> Hips auto=True
+  joint BackLowerLeg.l -> BackUpperLeg.l auto=True
+  joint BackUpperLeg.r -> Hips auto=True
+  joint BackLowerLeg.r -> BackUpperLeg.r auto=True
+  joint Spine1 -> Hips auto=True
+  joint Head -> Spine1 auto=True
+  joint FrontUpperLeg.l -> Spine1 auto=True
+  joint FrontLowerLeg.l -> FrontUpperLeg.l auto=True
+  joint FrontUpperLeg.r -> Spine1 auto=True
+  joint FrontLowerLeg.r -> FrontUpperLeg.r auto=True
+  body Hips mass=0,625
+  body BackUpperLeg.l mass=0,375
+  body BackLowerLeg.l mass=0,375
+  body BackUpperLeg.r mass=0,375
+  body BackLowerLeg.r mass=0,375
+  body Spine1 mass=0,625
+  body Head mass=0,25
+  body FrontUpperLeg.l mass=0,25
+  body FrontLowerLeg.l mass=0,25
+  body FrontUpperLeg.r mass=0,25
+  body FrontLowerLeg.r mass=0,25
+  rt Hare_ragdoll (0,000,0,000,0,000)
+  rt Visual (0,000,0,000,0,000)
+  rt Armature (0,000,0,000,0,000)
+  rt Root (0,000,0,000,0,000)
+  rt FrontLegTarget.l (-0,169,0,471,-0,005)
+  rt FrontLegTarget.r (0,169,0,471,-0,005)
+  rt Hips (0,000,0,182,-0,377)
+  rt BackUpperLeg.l (-0,124,0,227,-0,319)
+  rt BackLowerLeg.l (-0,135,0,210,-0,069)
+  rt BackFoot.l (-0,090,0,033,-0,233)
+  rt BackToe.l (-0,137,0,024,-0,062)
+  rt BackUpperLeg.r (0,124,0,227,-0,319)
+  rt BackLowerLeg.r (0,135,0,210,-0,069)
+  rt BackFoot.r (0,090,0,033,-0,233)
+  rt BackToe.r (0,137,0,024,-0,062)
+  rt Spine (0,000,0,374,-0,301)
+  rt Spine1 (0,000,0,563,-0,223)
+  rt Spine2 (0,000,0,650,-0,044)
+  rt Neck (0,000,0,641,0,228)
+  rt Head (0,000,0,742,0,323)
+  rt Ear.l (-0,052,0,887,0,354)
+  rt ear1.l (-0,122,1,036,0,257)
+  rt Ear.r (0,053,0,860,0,357)
+  rt ear1.r (0,099,1,013,0,253)
+  rt Shoulder.l (-0,040,0,710,0,151)
+  rt FrontUpperLeg.l (-0,127,0,603,0,034)
+  rt FrontLowerLeg.l (-0,198,0,368,-0,008)
+  rt FrontFoot.l (-0,085,0,067,0,258)
+  rt Shoulder.r (0,040,0,710,0,151)
+  rt FrontUpperLeg.r (0,127,0,603,0,034)
+  rt FrontLowerLeg.r (0,198,0,368,-0,008)
+  rt FrontFoot.r (0,085,0,067,0,258)
+  rt Tail (0,000,0,112,-0,286)
+  rt Hare (0,000,0,000,0,000)
+DEATH sfx_hare_death_vocal enabled=True inheritScale=False scale=False attach=False

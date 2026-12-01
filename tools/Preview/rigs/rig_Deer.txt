@@ -1,0 +1,160 @@
+PREFAB Deer scale (1.00, 1.00, 1.00) components [Transform,CapsuleCollider,Rigidbody,Character,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,AnimalAI,FootStep]
+capsule c=(0.00, 0.89, 0.00) r=0,8 h=1,784271 dir=1
+Deer p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  CapsuleCollider,Rigidbody,Character,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,AnimalAI,FootStep
+  EyePos p=(0,000,1,585,1,197) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  
+  Visual p=(0,000,-0,004,-0,206) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  Animator,LODGroup,CharacterAnimEvent,LevelEffects
+    CG p=(0,000,1,225,-0,535) X=(0,00,0,00,-1,00) Y=(-1,00,0,00,0,00) Z=(0,00,1,00,0,00) ls=1,00  
+      Pelvis p=(0,000,1,225,-0,535) X=(0,00,-1,00,0,00) Y=(0,00,0,00,1,00) Z=(-1,00,0,00,0,00) ls=1,00  
+        L Thigh p=(-0,129,1,225,-0,535) X=(0,01,1,00,-0,01) Y=(-0,03,0,01,1,00) Z=(1,00,-0,01,0,03) ls=1,00  
+          L Calf p=(-0,136,0,728,-0,530) X=(-0,01,0,76,0,65) Y=(-0,03,-0,65,0,76) Z=(1,00,-0,01,0,03) ls=1,00  
+            L HorseLink p=(-0,132,0,516,-0,713) X=(0,02,0,98,-0,18) Y=(-0,03,0,18,0,98) Z=(1,00,-0,01,0,03) ls=1,00  
+              L Foot p=(-0,138,0,177,-0,649) X=(0,00,0,00,1,00) Y=(0,00,-1,00,0,00) Z=(1,00,0,00,0,00) ls=1,00  
+                L Toe0 p=(-0,143,0,070,-0,574) X=(0,01,0,00,-1,00) Y=(0,02,1,00,0,00) Z=(1,00,-0,02,0,01) ls=1,00  
+                  L Toe0_end p=(-0,140,0,201,-0,573) X=(0,01,0,00,-1,00) Y=(0,02,1,00,0,00) Z=(1,00,-0,02,0,01) ls=1,00  
+        R Thigh p=(0,129,1,225,-0,535) X=(-0,01,1,00,-0,01) Y=(0,03,0,01,1,00) Z=(1,00,0,01,-0,03) ls=1,00  
+          R Calf p=(0,136,0,728,-0,530) X=(0,01,0,76,0,65) Y=(0,03,-0,65,0,76) Z=(1,00,0,01,-0,03) ls=1,00  
+            R HorseLink p=(0,132,0,516,-0,713) X=(-0,02,0,98,-0,18) Y=(0,03,0,18,0,98) Z=(1,00,0,01,-0,03) ls=1,00  
+              R Foot p=(0,138,0,177,-0,649) X=(0,00,0,00,1,00) Y=(0,00,-1,00,0,00) Z=(1,00,0,00,0,00) ls=1,00  
+                R Toe0 p=(0,143,0,070,-0,574) X=(-0,01,0,00,-1,00) Y=(-0,02,1,00,0,00) Z=(1,00,0,02,-0,01) ls=1,00  
+                  R Toe0_end p=(0,140,0,201,-0,573) X=(-0,01,0,00,-1,00) Y=(-0,02,1,00,0,00) Z=(1,00,0,02,-0,01) ls=1,00  
+        Spine p=(0,000,1,176,-0,477) X=(0,00,0,18,-0,98) Y=(0,00,-0,98,-0,18) Z=(-1,00,0,00,0,00) ls=1,00  
+          Spine1 p=(0,000,1,120,-0,166) X=(0,00,-0,02,-1,00) Y=(0,00,-1,00,0,02) Z=(-1,00,0,00,0,00) ls=1,00  
+            Spine2 p=(0,000,1,126,0,150) X=(0,00,-0,04,-1,00) Y=(0,00,-1,00,0,04) Z=(-1,00,0,00,0,00) ls=1,00  
+              L Clavicle p=(-0,161,1,285,0,257) X=(0,00,1,00,-0,01) Y=(-1,00,0,00,0,00) Z=(0,00,0,01,1,00) ls=1,00  
+                L UpperArm p=(-0,161,0,721,0,262) X=(0,00,1,00,0,00) Y=(0,02,0,00,1,00) Z=(1,00,0,00,-0,02) ls=1,00  
+                  L Forearm p=(-0,160,0,437,0,261) X=(0,00,1,00,0,01) Y=(0,02,-0,01,1,00) Z=(1,00,0,00,-0,02) ls=1,00  
+                    L Hand p=(-0,160,0,137,0,258) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                      L Finger0 p=(-0,160,0,038,0,314) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                        L Finger0_end p=(-0,160,0,038,0,427) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+              Neck p=(0,000,1,176,0,489) X=(0,00,-0,64,-0,77) Y=(0,00,-0,77,0,64) Z=(-1,00,0,00,0,00) ls=1,00  
+                Neck1 p=(0,000,1,333,0,675) X=(0,00,-0,72,-0,69) Y=(0,00,-0,69,0,72) Z=(-1,00,0,00,0,00) ls=1,00  
+                  Head p=(0,000,1,533,0,853) X=(0,00,-0,88,-0,47) Y=(0,00,-0,47,0,88) Z=(-1,00,0,00,0,00) ls=1,00  
+                    Eye L p=(-0,078,1,574,1,023) X=(0,79,0,15,-0,60) Y=(-0,09,-0,93,-0,35) Z=(-0,61,0,33,-0,72) ls=1,00  
+                      Eye L_end p=(-0,095,1,381,0,951) X=(0,79,0,15,-0,60) Y=(-0,09,-0,93,-0,35) Z=(-0,61,0,33,-0,72) ls=1,00  
+                    Eye R p=(0,078,1,574,1,023) X=(-0,79,0,15,-0,60) Y=(-0,09,0,93,0,35) Z=(0,61,0,33,-0,72) ls=1,00  
+                      Eye R_end p=(0,060,1,767,1,096) X=(-0,79,0,15,-0,60) Y=(-0,09,0,93,0,35) Z=(0,61,0,33,-0,72) ls=1,00  
+                    Jaw p=(0,000,1,382,1,097) X=(0,00,0,39,-0,92) Y=(0,00,-0,92,-0,39) Z=(-1,00,0,00,0,00) ls=1,00  
+                      Jaw_end p=(0,000,1,192,1,016) X=(0,00,0,39,-0,92) Y=(0,00,-0,92,-0,39) Z=(-1,00,0,00,0,00) ls=1,00  
+                    L Ear p=(-0,113,1,672,0,895) X=(0,81,-0,48,-0,34) Y=(0,04,0,63,-0,78) Z=(0,59,0,61,0,53) ls=1,00  
+                      L Ear_end p=(-0,104,1,802,0,734) X=(0,81,-0,48,-0,34) Y=(0,04,0,63,-0,78) Z=(0,59,0,61,0,53) ls=1,00  
+                    R Ear p=(0,113,1,672,0,895) X=(-0,81,-0,48,-0,34) Y=(-0,04,0,63,-0,78) Z=(0,59,-0,61,-0,53) ls=1,00  
+                      R Ear_end p=(0,104,1,802,0,734) X=(-0,81,-0,48,-0,34) Y=(-0,04,0,63,-0,78) Z=(0,59,-0,61,-0,53) ls=1,00  
+                    Antlers 01 p=(0,000,1,693,0,942) X=(1,00,0,00,0,00) Y=(0,00,0,02,-1,00) Z=(0,00,1,00,0,02) ls=1,00 [inactive] MeshFilter,MeshRenderer
+                    Antlers 04 p=(0,000,1,693,0,942) X=(1,00,0,00,0,00) Y=(0,00,0,02,-1,00) Z=(0,00,1,00,0,02) ls=1,00 [inactive] MeshFilter,MeshRenderer
+                    Antlers 05 p=(0,000,1,693,0,942) X=(1,00,0,00,0,00) Y=(0,00,0,02,-1,00) Z=(0,00,1,00,0,02) ls=1,00 [inactive] MeshFilter,MeshRenderer
+              R Clavicle p=(0,161,1,285,0,257) X=(0,00,1,00,-0,01) Y=(1,00,0,00,0,00) Z=(0,00,-0,01,-1,00) ls=1,00  
+                R UpperArm p=(0,161,0,721,0,262) X=(0,00,1,00,0,00) Y=(-0,02,0,00,1,00) Z=(1,00,0,00,0,02) ls=1,00  
+                  R Forearm p=(0,160,0,437,0,261) X=(0,00,1,00,0,01) Y=(-0,02,-0,01,1,00) Z=(1,00,0,00,0,02) ls=1,00  
+                    R Hand p=(0,160,0,137,0,258) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                      R Finger0 p=(0,160,0,038,0,314) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                        R Finger0_end p=(0,160,0,038,0,427) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+        Tail p=(0,000,1,250,-0,809) X=(0,00,0,98,0,21) Y=(0,00,0,21,-0,98) Z=(-1,00,0,00,0,00) ls=1,00  
+          Tail_end p=(0,000,1,283,-0,958) X=(0,00,0,98,0,21) Y=(0,00,0,21,-0,98) Z=(-1,00,0,00,0,00) ls=1,00  
+    Deer 003 p=(0,000,-0,004,-0,206) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+SMR Deer 003 mesh=Deer 003 verts=2575 readable=True root=Pelvis bones=33 mats=Deer 2:Custom/Creature
+  bones: Pelvis Spine Spine1 Spine2 Neck Neck1 Head L Ear R Ear Jaw Eye L Eye R L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail
+  dom Pelvis: n=85 min=(-0,16,0,85,-0,81) max=(0,16,1,36,-0,46)
+  dom Spine: n=34 min=(-0,23,0,76,-0,49) max=(0,23,1,37,-0,21)
+  dom Spine1: n=28 min=(-0,25,0,70,-0,20) max=(0,25,1,34,0,04)
+  dom Spine2: n=68 min=(-0,24,0,70,0,06) max=(0,24,1,37,0,50)
+  dom Neck: n=88 min=(-0,18,0,84,0,45) max=(0,18,1,48,0,80)
+  dom Neck1: n=48 min=(-0,11,1,23,0,71) max=(0,11,1,56,0,92)
+  dom Head: n=716 min=(-0,14,1,35,0,77) max=(0,14,1,71,1,29)
+  dom L Ear: n=126 min=(-0,28,1,64,0,86) max=(-0,11,1,78,0,99)
+  dom R Ear: n=126 min=(0,11,1,64,0,86) max=(0,28,1,78,0,99)
+  dom Jaw: n=201 min=(-0,05,1,33,1,12) max=(0,05,1,37,1,24)
+  dom Eye L: n=79 min=(-0,13,1,53,0,99) max=(-0,06,1,61,1,06)
+  dom Eye R: n=79 min=(0,06,1,53,0,99) max=(0,13,1,61,1,06)
+  dom L Clavicle: n=41 min=(-0,25,0,65,0,15) max=(-0,10,1,28,0,45)
+  dom L UpperArm: n=40 min=(-0,23,0,46,0,19) max=(-0,08,0,72,0,39)
+  dom L Forearm: n=43 min=(-0,19,0,13,0,22) max=(-0,11,0,43,0,31)
+  dom L Hand: n=20 min=(-0,18,0,07,0,21) max=(-0,13,0,14,0,32)
+  dom L Finger0: n=75 min=(-0,21,-0,01,0,27) max=(-0,11,0,06,0,41)
+  dom R Clavicle: n=39 min=(0,10,0,65,0,15) max=(0,25,1,14,0,45)
+  dom R UpperArm: n=40 min=(0,08,0,46,0,19) max=(0,23,0,72,0,39)
+  dom R Forearm: n=39 min=(0,11,0,18,0,22) max=(0,19,0,43,0,31)
+  dom R Hand: n=24 min=(0,13,0,07,0,21) max=(0,18,0,14,0,32)
+  dom R Finger0: n=75 min=(0,11,-0,01,0,27) max=(0,21,0,06,0,41)
+  dom L Thigh: n=32 min=(-0,27,0,73,-0,72) max=(-0,14,1,27,-0,35)
+  dom L Calf: n=41 min=(-0,18,0,50,-0,76) max=(-0,06,0,74,-0,41)
+  dom L HorseLink: n=30 min=(-0,16,0,20,-0,75) max=(-0,09,0,49,-0,61)
+  dom L Foot: n=55 min=(-0,18,0,06,-0,69) max=(-0,10,0,18,-0,50)
+  dom L Toe0: n=50 min=(-0,19,0,00,-0,60) max=(-0,09,0,06,-0,43)
+  dom R Thigh: n=32 min=(0,14,0,73,-0,72) max=(0,27,1,27,-0,35)
+  dom R Calf: n=41 min=(0,06,0,50,-0,76) max=(0,18,0,74,-0,41)
+  dom R HorseLink: n=30 min=(0,09,0,20,-0,75) max=(0,16,0,49,-0,61)
+  dom R Foot: n=49 min=(0,10,0,06,-0,69) max=(0,18,0,18,-0,53)
+  dom R Toe0: n=56 min=(0,09,0,00,-0,60) max=(0,19,0,07,-0,43)
+  dom Tail: n=45 min=(-0,09,1,04,-0,86) max=(0,09,1,24,-0,79)
+DEATH vfx_deer_death enabled=True inheritScale=False scale=False attach=False
+DEATH deer_ragdoll enabled=True inheritScale=False scale=False attach=False
+  ragdoll comps [Transform,LODGroup,ZNetView,Ragdoll]
+  rend Deer 003 SkinnedMeshRenderer mats=Deer 2
+  joint L Thigh -> Pelvis auto=True
+  joint L HorseLink -> L Thigh auto=True
+  joint R Thigh -> Pelvis auto=True
+  joint R HorseLink -> R Thigh auto=True
+  joint Spine1 -> Pelvis auto=True
+  joint L UpperArm -> Spine1 auto=True
+  joint L Forearm -> L UpperArm auto=True
+  joint Head -> Spine1 auto=True
+  joint R UpperArm -> Spine1 auto=True
+  joint R Forearm -> R UpperArm auto=True
+  body Pelvis mass=3,125
+  body L Thigh mass=1,875
+  body L HorseLink mass=1,875
+  body R Thigh mass=1,875
+  body R HorseLink mass=1,875
+  body Spine1 mass=3,125
+  body L UpperArm mass=1,25
+  body L Forearm mass=1,25
+  body Head mass=1,25
+  body R UpperArm mass=1,25
+  body R Forearm mass=1,25
+  rt deer_ragdoll (0,000,0,000,0,000)
+  rt CG (0,000,1,229,-0,532)
+  rt Pelvis (0,000,1,229,-0,532)
+  rt L Thigh (-0,129,1,229,-0,532)
+  rt L Calf (-0,136,0,732,-0,527)
+  rt L HorseLink (-0,132,0,520,-0,710)
+  rt L Foot (-0,138,0,181,-0,647)
+  rt L Toe0 (-0,143,0,074,-0,571)
+  rt L Toe0_end (-0,140,0,205,-0,571)
+  rt R Thigh (0,129,1,229,-0,532)
+  rt R Calf (0,136,0,732,-0,527)
+  rt R HorseLink (0,132,0,520,-0,710)
+  rt R Foot (0,138,0,181,-0,647)
+  rt R Toe0 (0,143,0,074,-0,571)
+  rt R Toe0_end (0,140,0,205,-0,571)
+  rt Spine (0,000,1,180,-0,474)
+  rt Spine1 (0,000,1,124,-0,163)
+  rt Spine2 (0,000,1,130,0,153)
+  rt L Clavicle (-0,161,1,289,0,260)
+  rt L UpperArm (-0,161,0,725,0,265)
+  rt L Forearm (-0,160,0,441,0,263)
+  rt L Hand (-0,160,0,141,0,261)
+  rt L Finger0 (-0,160,0,042,0,317)
+  rt L Finger0_end (-0,160,0,042,0,430)
+  rt Neck (0,000,1,180,0,492)
+  rt Neck1 (0,000,1,337,0,678)
+  rt Head (0,000,1,537,0,856)
+  rt Eye L (-0,078,1,578,1,026)
+  rt Eye L_end (-0,095,1,385,0,953)
+  rt Eye R (0,078,1,578,1,026)
+  rt Eye R_end (0,060,1,771,1,099)
+  rt Jaw (0,000,1,386,1,100)
+  rt Jaw_end (0,000,1,196,1,018)
+  rt L Ear (-0,113,1,676,0,898)
+  rt L Ear_end (-0,104,1,806,0,737)
+  rt R Ear (0,113,1,676,0,898)
+  rt R Ear_end (0,104,1,806,0,737)
+  rt R Clavicle (0,161,1,289,0,260)
+  rt R UpperArm (0,161,0,725,0,265)
+  rt R Forearm (0,160,0,441,0,263)
+  rt R Hand (0,160,0,141,0,261)
+  rt R Finger0 (0,160,0,042,0,317)
+  rt R Finger0_end (0,160,0,042,0,430)
+  rt Tail (0,000,1,254,-0,807)
+  rt Tail_end (0,000,1,287,-0,956)
+  rt Deer 003 (0,000,0,000,0,000)
+DEATH sfx_deer_death enabled=True inheritScale=False scale=False attach=False

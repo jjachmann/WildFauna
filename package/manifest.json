@@ -1,0 +1,10 @@
+{
+    "name": "WildFauna",
+    "version_number": "0.1.0",
+    "website_url": "https://github.com/jjachmann/WildFauna",
+    "description": "Thirteen new wild animal species with males, females and young: families roam the land, breed when fed, can be lured and tamed at a feeding trough, and give hides, meat and trophies for a tannery, rugs and soups.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.3"
+    ]
+}

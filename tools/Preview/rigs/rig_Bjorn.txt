@@ -1,0 +1,133 @@
+PREFAB Bjorn scale (1.00, 1.00, 1.00) components [Transform,CapsuleCollider,Rigidbody,Humanoid,MonsterAI,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,FootStep,LevelEffects]
+capsule c=(0.00, 1.40, 0.00) r=1,324088 h=3,5 dir=2
+Bjorn p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  CapsuleCollider,Rigidbody,Humanoid,MonsterAI,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,FootStep,LevelEffects
+  EyePos p=(0,000,1,540,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  
+  Visual p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  Animator,CharacterAnimEvent,AnimationEffect
+    Armature p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00  
+      Root p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+        CoG p=(0,000,1,729,-0,292) X=(-1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,-1,00) ls=1,00  
+          Hip p=(0,000,1,668,-1,690) X=(-1,00,0,00,0,00) Y=(0,00,0,05,1,00) Z=(0,00,1,00,-0,05) ls=1,00  
+            Pelvis.C p=(0,000,1,488,-1,521) X=(-1,00,0,00,0,00) Y=(0,00,-0,78,0,63) Z=(0,00,0,63,0,78) ls=1,00  
+            Pelvis.L p=(-0,107,1,802,-1,419) X=(-0,36,-0,12,-0,92) Y=(-0,79,-0,48,0,38) Z=(-0,49,0,87,0,08) ls=1,00  
+              Back_UpperLeg.L p=(-0,764,1,399,-1,106) X=(-0,99,0,11,-0,03) Y=(-0,11,-0,99,0,05) Z=(-0,02,0,06,1,00) ls=1,00  
+                Back_LowerLeg.L p=(-0,859,0,576,-1,061) X=(-0,99,0,11,-0,01) Y=(-0,08,-0,83,-0,56) Z=(-0,07,-0,55,0,83) ls=1,00  
+                  Back_Foot.L p=(-0,896,0,214,-1,306) X=(-1,00,0,00,0,00) Y=(0,00,-0,73,0,69) Z=(0,00,0,69,0,73) ls=1,00  
+                    Back_Toe.L p=(-0,896,0,000,-1,103) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+            Pelvis.R p=(0,107,1,802,-1,419) X=(-0,36,0,12,0,92) Y=(0,79,-0,48,0,38) Z=(0,49,0,87,0,08) ls=1,00  
+              Back_UpperLeg.R p=(0,764,1,399,-1,106) X=(-0,99,-0,11,0,03) Y=(0,11,-0,99,0,05) Z=(0,02,0,06,1,00) ls=1,00  
+                Back_LowerLeg.R p=(0,859,0,576,-1,061) X=(-0,99,-0,11,0,01) Y=(0,08,-0,83,-0,56) Z=(0,07,-0,55,0,83) ls=1,00  
+                  Back_Foot.R p=(0,896,0,214,-1,306) X=(-1,00,0,00,0,00) Y=(0,00,-0,73,0,69) Z=(0,00,0,69,0,73) ls=1,00  
+                    Back_Toe.R p=(0,896,0,000,-1,103) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+            Spine_01 p=(0,000,1,705,-0,991) X=(-1,00,0,00,0,00) Y=(0,00,0,04,1,00) Z=(0,00,1,00,-0,04) ls=1,00  
+              Abdomen p=(-0,064,1,607,-0,330) X=(-1,00,0,00,0,00) Y=(0,00,-0,99,0,17) Z=(0,00,0,17,0,99) ls=1,00  
+              Spine_02 p=(0,000,1,729,-0,292) X=(-1,00,0,00,0,00) Y=(0,00,0,19,0,98) Z=(0,00,0,98,-0,19) ls=1,00  
+                Chest p=(0,000,1,837,0,274) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+                  Breast p=(0,000,1,694,0,552) X=(-1,00,0,00,0,00) Y=(0,00,-0,98,0,19) Z=(0,00,0,19,0,98) ls=1,00  
+                  Neck p=(0,000,1,839,1,060) X=(-1,00,0,00,0,00) Y=(0,00,-0,34,0,94) Z=(0,00,0,94,0,34) ls=1,00  
+                    Head p=(0,000,1,738,1,344) X=(-1,00,0,00,0,00) Y=(0,00,-0,32,0,95) Z=(0,00,0,95,0,32) ls=1,00  
+                      Ear.L p=(-0,416,1,909,1,590) X=(-0,90,-0,44,-0,02) Y=(-0,43,0,86,0,29) Z=(-0,11,0,27,-0,96) ls=1,00  
+                      Ear.R p=(0,416,1,909,1,590) X=(-0,90,0,44,0,02) Y=(0,43,0,86,0,29) Z=(0,11,0,27,-0,96) ls=1,00  
+                      Jaw p=(0,000,1,141,1,790) X=(-1,00,0,00,0,00) Y=(0,00,0,09,1,00) Z=(0,00,1,00,-0,09) ls=1,00  
+                      Nose p=(0,000,1,456,2,173) X=(-1,00,0,00,0,00) Y=(0,00,-0,04,1,00) Z=(0,00,1,00,0,04) ls=1,00  
+                      Sphere p=(0,000,1,738,1,344) X=(-1,00,0,00,0,00) Y=(0,00,-0,32,0,95) Z=(0,00,0,95,0,32) ls=0,01  SphereCollider
+                  Shoulder.L p=(-0,119,2,191,0,630) X=(-0,10,0,05,-0,99) Y=(-0,68,-0,73,0,03) Z=(-0,72,0,68,0,11) ls=1,00  
+                    Front_UpperLeg.L p=(-0,646,1,626,0,655) X=(-0,99,0,15,0,01) Y=(-0,15,-0,98,-0,10) Z=(-0,01,-0,10,1,00) ls=1,00  
+                      Front_LowerLeg.L p=(-0,783,0,719,0,565) X=(-0,99,0,12,0,03) Y=(-0,10,-0,91,0,39) Z=(0,08,0,39,0,92) ls=1,00  
+                        Front_Foot.L p=(-0,826,0,315,0,740) X=(-1,00,0,00,0,00) Y=(0,00,-0,66,0,75) Z=(0,00,0,75,0,66) ls=1,00  
+                          Front_Toe.L p=(-0,826,0,000,1,097) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+                  Shoulder.R p=(0,119,2,140,0,637) X=(-0,10,-0,05,0,99) Y=(0,68,-0,73,0,03) Z=(0,72,0,68,0,11) ls=1,00  
+                    Front_UpperLeg.R p=(0,646,1,575,0,663) X=(-0,99,-0,16,-0,01) Y=(0,16,-0,97,-0,18) Z=(0,02,-0,18,0,98) ls=1,00  
+                      Front_LowerLeg.R p=(0,793,0,681,0,494) X=(-0,99,-0,12,-0,04) Y=(0,07,-0,83,0,56) Z=(-0,10,0,55,0,83) ls=1,00  
+                        Front_Foot.R p=(0,826,0,315,0,740) X=(-1,00,0,00,0,00) Y=(0,00,-0,66,0,75) Z=(0,00,0,75,0,66) ls=1,00  
+                          Front_Toe.R p=(0,826,0,000,1,097) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=1,00  
+            Tail p=(0,000,1,668,-1,690) X=(-1,00,0,00,0,00) Y=(0,00,-0,25,-0,97) Z=(0,00,-0,97,0,25) ls=1,00  
+    arrow p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00 [inactive] SkinnedMeshRenderer
+    Asora p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+    Cube.001 p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+    Cube.002 p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+    Plane p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=100,00  SkinnedMeshRenderer
+    Sphere p=(0,000,0,000,0,000) X=(-1,00,0,00,0,00) Y=(0,00,0,00,1,00) Z=(0,00,1,00,0,00) ls=237,51  SkinnedMeshRenderer
+    RunHitDamager p=(0,000,1,375,2,334) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00 [inactive] SphereCollider,BoxCollider,Aoe
+SMR arrow mesh=null verts=0 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+SMR Asora mesh=Asora verts=1874 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+SMR Cube.001 mesh=Cube.001 verts=512 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+SMR Cube.002 mesh=Cube.002 verts=320 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+SMR Plane mesh=Plane verts=576 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+SMR Sphere mesh=Sphere verts=34 readable=False root=Root bones=36 mats=Bjorn_mat:Custom/Creature
+  bones: Root CoG Hip Spine_01 Spine_02 Chest Neck Head Nose Jaw Ear.R Ear.L Shoulder.R Front_UpperLeg.R Front_LowerLeg.R Front_Foot.R Front_Toe.R Shoulder.L Front_UpperLeg.L Front_LowerLeg.L Front_Foot.L Front_Toe.L Breast Abdomen Pelvis.R Back_UpperLeg.R Back_LowerLeg.R Back_Foot.R Back_Toe.R Pelvis.L Back_UpperLeg.L Back_LowerLeg.L Back_Foot.L Back_Toe.L Pelvis.C Tail
+DEATH fx_bjorn_death enabled=True inheritScale=False scale=False attach=False
+DEATH Bjorn_ragdoll enabled=True inheritScale=False scale=False attach=False
+  ragdoll comps [Transform,ZNetView,Ragdoll,LODGroup]
+  rend arrow SkinnedMeshRenderer mats=Bjorn_mat
+  rend Asora SkinnedMeshRenderer mats=Bjorn_mat
+  rend Cube.001 SkinnedMeshRenderer mats=Bjorn_mat
+  rend Cube.002 SkinnedMeshRenderer mats=Bjorn_mat
+  rend Plane SkinnedMeshRenderer mats=Bjorn_mat
+  rend Sphere SkinnedMeshRenderer mats=Bjorn_mat
+  joint Back_UpperLeg.L -> Hip auto=True
+  joint Back_UpperLeg.R -> Hip auto=True
+  joint Chest -> Hip auto=True
+  joint Head -> Chest auto=True
+  joint Front_UpperLeg.L -> Chest auto=True
+  joint Front_LowerLeg.L -> Front_UpperLeg.L auto=True
+  joint Front_UpperLeg.R -> Chest auto=True
+  joint Front_LowerLeg.R -> Front_UpperLeg.R auto=True
+  body Hip mass=5
+  body Back_UpperLeg.L mass=5
+  body Back_UpperLeg.R mass=5
+  body Chest mass=5
+  body Head mass=5
+  body Front_UpperLeg.L mass=5
+  body Front_LowerLeg.L mass=5
+  body Front_UpperLeg.R mass=5
+  body Front_LowerLeg.R mass=5
+  rt Bjorn_ragdoll (0,000,0,000,0,000)
+  rt Armature (0,000,0,000,0,000)
+  rt Root (0,000,0,000,0,000)
+  rt CoG (0,000,1,729,-0,292)
+  rt Hip (0,000,1,668,-1,690)
+  rt Pelvis.C (0,000,1,488,-1,521)
+  rt Pelvis.L (-0,107,1,802,-1,419)
+  rt Back_UpperLeg.L (-0,764,1,399,-1,106)
+  rt Back_LowerLeg.L (-0,859,0,576,-1,061)
+  rt Back_Foot.L (-0,896,0,214,-1,306)
+  rt Back_Toe.L (-0,896,0,000,-1,103)
+  rt Pelvis.R (0,107,1,802,-1,419)
+  rt Back_UpperLeg.R (0,764,1,399,-1,106)
+  rt Back_LowerLeg.R (0,859,0,576,-1,061)
+  rt Back_Foot.R (0,896,0,214,-1,306)
+  rt Back_Toe.R (0,896,0,000,-1,103)
+  rt Spine_01 (0,000,1,705,-0,991)
+  rt Abdomen (-0,064,1,607,-0,330)
+  rt Spine_02 (0,000,1,729,-0,292)
+  rt Chest (0,000,1,837,0,274)
+  rt Breast (0,000,1,694,0,552)
+  rt Neck (0,000,1,839,1,060)
+  rt Head (0,000,1,738,1,344)
+  rt Ear.L (-0,416,1,909,1,590)
+  rt Ear.R (0,416,1,909,1,590)
+  rt Jaw (0,000,1,141,1,790)
+  rt Nose (0,000,1,456,2,173)
+  rt Shoulder.L (-0,119,2,191,0,630)
+  rt Front_UpperLeg.L (-0,646,1,626,0,655)
+  rt Front_LowerLeg.L (-0,783,0,719,0,565)
+  rt Front_Foot.L (-0,826,0,315,0,740)
+  rt Front_Toe.L (-0,826,0,000,1,097)
+  rt Shoulder.R (0,119,2,140,0,637)
+  rt Front_UpperLeg.R (0,646,1,575,0,663)
+  rt Front_LowerLeg.R (0,793,0,681,0,494)
+  rt Front_Foot.R (0,826,0,315,0,740)
+  rt Front_Toe.R (0,826,0,000,1,097)
+  rt Tail (0,000,1,668,-1,690)
+  rt arrow (0,000,0,000,0,000)
+  rt Asora (0,000,0,000,0,000)
+  rt Cube.001 (0,000,0,000,0,000)
+  rt Cube.002 (0,000,0,000,0,000)
+  rt Plane (0,000,0,000,0,000)
+  rt Sphere (0,000,0,000,0,000)
+DEATH sfx_bear_death enabled=True inheritScale=False scale=False attach=False

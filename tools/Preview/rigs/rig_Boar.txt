@@ -1,0 +1,197 @@
+PREFAB Boar scale (1.00, 1.00, 1.00) components [Transform,CapsuleCollider,Rigidbody,Humanoid,MonsterAI,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,FootStep,Procreation,Tameable]
+capsule c=(0.00, 0.70, 0.00) r=0,5 h=1,4 dir=1
+Boar p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  CapsuleCollider,Rigidbody,Humanoid,MonsterAI,CharacterDrop,ZNetView,ZSyncTransform,ZSyncAnimation,FootStep,Procreation,Tameable
+  EyePos p=(0,000,0,905,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  
+  Visual p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,1,00,0,00) Z=(0,00,0,00,1,00) ls=1,00  Animator,CharacterAnimEvent,LODGroup,LevelEffects
+    CG p=(0,000,0,809,-0,362) X=(0,00,0,00,-1,00) Y=(-1,00,0,00,0,00) Z=(0,00,1,00,0,00) ls=1,00  
+      Pelvis p=(0,000,0,809,-0,362) X=(0,00,-1,00,0,00) Y=(0,00,0,00,1,00) Z=(-1,00,0,00,0,00) ls=1,00  
+        L Thigh p=(-0,146,0,809,-0,362) X=(0,03,1,00,-0,04) Y=(-0,03,0,04,1,00) Z=(1,00,-0,03,0,03) ls=1,00  
+          L Calf p=(-0,155,0,465,-0,350) X=(0,00,0,81,0,58) Y=(-0,04,-0,58,0,81) Z=(1,00,-0,03,0,03) ls=1,00  
+            L HorseLink p=(-0,156,0,294,-0,473) X=(0,03,1,00,0,02) Y=(-0,03,-0,02,1,00) Z=(1,00,-0,03,0,03) ls=1,00  
+              L Foot p=(-0,160,0,112,-0,476) X=(0,00,0,00,1,00) Y=(0,00,-1,00,0,00) Z=(1,00,0,00,0,00) ls=1,00  
+                L Toe0 p=(-0,161,0,060,-0,461) X=(0,02,1,00,0,00) Y=(0,03,0,00,1,00) Z=(1,00,-0,02,-0,03) ls=1,00  
+                  L Toe0_end p=(-0,159,0,060,-0,408) X=(0,02,1,00,0,00) Y=(0,03,0,00,1,00) Z=(1,00,-0,02,-0,03) ls=1,00  
+        R Thigh p=(0,146,0,809,-0,362) X=(-0,03,1,00,-0,04) Y=(0,03,0,04,1,00) Z=(1,00,0,03,-0,03) ls=1,00  
+          R Calf p=(0,155,0,465,-0,350) X=(0,00,0,81,0,58) Y=(0,04,-0,58,0,81) Z=(1,00,0,03,-0,03) ls=1,00  
+            R HorseLink p=(0,156,0,294,-0,473) X=(-0,03,1,00,0,02) Y=(0,03,-0,02,1,00) Z=(1,00,0,03,-0,03) ls=1,00  
+              R Foot p=(0,160,0,112,-0,476) X=(0,00,0,00,1,00) Y=(0,00,-1,00,0,00) Z=(1,00,0,00,0,00) ls=1,00  
+                R Toe0 p=(0,161,0,060,-0,461) X=(-0,02,1,00,0,00) Y=(-0,03,0,00,1,00) Z=(1,00,0,02,0,03) ls=1,00  
+                  R Toe0_end p=(0,159,0,060,-0,408) X=(-0,02,1,00,0,00) Y=(-0,03,0,00,1,00) Z=(1,00,0,02,0,03) ls=1,00  
+        Spine p=(0,000,0,775,-0,323) X=(0,00,0,18,-0,98) Y=(0,00,-0,98,-0,18) Z=(-1,00,0,00,0,00) ls=1,00  
+          Spine1 p=(0,000,0,732,-0,081) X=(0,00,-0,02,-1,00) Y=(0,00,-1,00,0,02) Z=(-1,00,0,00,0,00) ls=1,00  
+            Spine2 p=(0,000,0,737,0,165) X=(0,00,-0,04,-1,00) Y=(0,00,-1,00,0,04) Z=(-1,00,0,00,0,00) ls=1,00  
+              L Clavicle p=(-0,148,0,798,0,261) X=(0,08,1,00,0,04) Y=(-1,00,0,08,0,00) Z=(-0,01,-0,04,1,00) ls=1,00  
+                L UpperArm p=(-0,185,0,324,0,243) X=(0,00,1,00,0,00) Y=(0,02,0,00,1,00) Z=(1,00,0,00,-0,02) ls=1,00  
+                  L Forearm p=(-0,185,0,184,0,242) X=(0,00,1,00,0,01) Y=(0,02,-0,01,1,00) Z=(1,00,0,00,-0,02) ls=1,00  
+                    L Hand p=(-0,184,0,077,0,241) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                      L Finger0 p=(-0,183,0,038,0,254) X=(0,00,1,00,-0,05) Y=(0,00,0,05,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                        L Finger0_end p=(-0,183,0,040,0,296) X=(0,00,1,00,-0,05) Y=(0,00,0,05,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+              Neck p=(0,000,0,672,0,412) X=(0,00,0,03,-1,00) Y=(0,00,-1,00,-0,03) Z=(-1,00,0,00,0,00) ls=1,00  
+                Head p=(0,000,0,677,0,559) X=(0,00,-0,88,-0,47) Y=(0,00,-0,47,0,88) Z=(-1,00,0,00,0,00) ls=1,00  
+                  Eye L p=(-0,074,0,693,0,772) X=(0,47,0,22,-0,85) Y=(-0,06,-0,96,-0,28) Z=(-0,88,0,18,-0,44) ls=1,00  
+                    Eye L_end p=(-0,087,0,483,0,711) X=(0,47,0,22,-0,85) Y=(-0,06,-0,96,-0,28) Z=(-0,88,0,18,-0,44) ls=1,00  
+                  Eye R p=(0,074,0,693,0,772) X=(-0,47,0,22,-0,85) Y=(-0,06,0,96,0,28) Z=(0,88,0,18,-0,44) ls=1,00  
+                    Eye R_end p=(0,062,0,904,0,834) X=(-0,47,0,22,-0,85) Y=(-0,06,0,96,0,28) Z=(0,88,0,18,-0,44) ls=1,00  
+                  Jaw p=(0,000,0,485,0,759) X=(0,00,0,39,-0,92) Y=(0,00,-0,92,-0,39) Z=(-1,00,0,00,0,00) ls=1,00  
+                    Jaw_end p=(0,000,0,283,0,672) X=(0,00,0,39,-0,92) Y=(0,00,-0,92,-0,39) Z=(-1,00,0,00,0,00) ls=1,00  
+                  L Ear p=(-0,108,0,774,0,672) X=(0,51,-0,85,0,16) Y=(0,77,0,37,-0,52) Z=(0,38,0,38,0,84) ls=1,00  
+                    L Ear_end p=(0,061,0,855,0,559) X=(0,51,-0,85,0,16) Y=(0,77,0,37,-0,52) Z=(0,38,0,38,0,84) ls=1,00  
+                  R Ear p=(0,108,0,774,0,672) X=(-0,51,-0,85,0,16) Y=(-0,73,0,33,-0,59) Z=(0,45,-0,41,-0,79) ls=1,00  
+                    R Ear_end p=(-0,053,0,848,0,543) X=(-0,51,-0,85,0,16) Y=(-0,73,0,33,-0,59) Z=(0,45,-0,41,-0,79) ls=1,00  
+              R Clavicle p=(0,148,0,798,0,261) X=(-0,08,1,00,0,04) Y=(1,00,0,08,0,00) Z=(-0,01,0,04,-1,00) ls=1,00  
+                R UpperArm p=(0,185,0,324,0,243) X=(0,00,1,00,0,00) Y=(-0,02,0,00,1,00) Z=(1,00,0,00,0,02) ls=1,00  
+                  R Forearm p=(0,185,0,184,0,242) X=(0,00,1,00,0,01) Y=(-0,02,-0,01,1,00) Z=(1,00,0,00,0,02) ls=1,00  
+                    R Hand p=(0,184,0,077,0,241) X=(0,00,1,00,0,00) Y=(0,00,0,00,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                      R Finger0 p=(0,183,0,038,0,254) X=(0,00,1,00,-0,05) Y=(0,00,0,05,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+                        R Finger0_end p=(0,183,0,040,0,296) X=(0,00,1,00,-0,05) Y=(0,00,0,05,1,00) Z=(1,00,0,00,0,00) ls=1,00  
+        Tail01 p=(0,000,0,806,-0,586) X=(0,00,0,99,0,15) Y=(0,00,0,15,-0,99) Z=(-1,00,0,00,0,00) ls=1,00  
+          Tail02 p=(0,000,0,645,-0,611) X=(0,00,0,99,-0,12) Y=(0,00,-0,12,-0,99) Z=(-1,00,0,00,0,00) ls=1,00  
+            Tail03 p=(0,000,0,483,-0,592) X=(0,00,1,00,0,00) Y=(0,00,0,00,-1,00) Z=(-1,00,0,00,0,00) ls=1,00  
+              Tail03_end p=(0,000,0,482,-0,755) X=(0,00,1,00,0,00) Y=(0,00,0,00,-1,00) Z=(-1,00,0,00,0,00) ls=1,00  
+    Fangs 001 p=(0,000,0,458,0,853) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00 [inactive] SkinnedMeshRenderer
+    Fangs 003 p=(0,000,0,458,0,853) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00 [inactive] SkinnedMeshRenderer
+    Fangs 004 p=(0,000,0,458,0,853) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00  SkinnedMeshRenderer
+    Fangs 005 p=(0,000,0,458,0,853) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00 [inactive] SkinnedMeshRenderer
+    Fangs 006 p=(0,000,0,458,0,853) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00 [inactive] SkinnedMeshRenderer
+    Poly Art Boar p=(0,000,0,000,0,000) X=(1,00,0,00,0,00) Y=(0,00,0,00,-1,00) Z=(0,00,1,00,0,00) ls=1,00  SkinnedMeshRenderer
+SMR Fangs 001 mesh=Fangs 001 verts=116 readable=True root=Pelvis bones=34 mats=Tusk White:Standard
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Head: n=62 min=(-0,11,0,44,0,87) max=(0,10,0,60,0,95)
+  dom Jaw: n=54 min=(-0,10,0,46,0,84) max=(0,10,0,55,0,87)
+SMR Fangs 003 mesh=Fangs 003 verts=115 readable=True root=Pelvis bones=34 mats=Tusk White:Standard
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Head: n=60 min=(-0,15,0,44,0,88) max=(0,15,0,58,1,11)
+  dom Jaw: n=55 min=(-0,13,0,45,0,83) max=(0,13,0,54,0,87)
+SMR Fangs 004 mesh=Fangs 004 verts=123 readable=True root=Pelvis bones=34 mats=Tusk White:Standard
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Head: n=60 min=(-0,12,0,44,0,88) max=(0,10,0,54,0,97)
+  dom Jaw: n=63 min=(-0,13,0,44,0,80) max=(0,13,0,61,0,94)
+SMR Fangs 005 mesh=Fangs 005 verts=144 readable=True root=Pelvis bones=34 mats=Tusk White:Standard
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Head: n=72 min=(-0,12,0,43,0,87) max=(0,12,0,70,1,02)
+  dom Jaw: n=72 min=(-0,18,0,46,0,78) max=(0,17,0,57,0,88)
+SMR Fangs 006 mesh=Fangs 006 verts=216 readable=True root=Pelvis bones=34 mats=Tusk White:Standard
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Head: n=144 min=(-0,12,0,39,0,87) max=(0,11,0,70,1,13)
+  dom Jaw: n=72 min=(-0,16,0,44,0,79) max=(0,14,0,51,0,86)
+SMR Poly Art Boar mesh=Poly Art Boar verts=1380 readable=True root=Pelvis bones=34 mats=Boar Skin Valheim:Custom/Creature
+  bones: Pelvis Spine Spine1 Spine2 Neck Head L Ear R Ear Jaw Eye R Eye L L Clavicle L UpperArm L Forearm L Hand L Finger0 R Clavicle R UpperArm R Forearm R Hand R Finger0 L Thigh L Calf L HorseLink L Foot L Toe0 R Thigh R Calf R HorseLink R Foot R Toe0 Tail01 Tail02 Tail03
+  dom Pelvis: n=16 min=(0,00,0,53,-0,57) max=(0,00,0,97,-0,40)
+  dom Spine: n=20 min=(-0,19,0,34,-0,37) max=(0,19,0,98,-0,14)
+  dom Spine1: n=34 min=(-0,22,0,30,-0,16) max=(0,22,0,95,0,18)
+  dom Spine2: n=44 min=(-0,25,0,33,0,16) max=(0,25,0,98,0,44)
+  dom Neck: n=51 min=(-0,19,0,38,0,40) max=(0,19,0,91,0,61)
+  dom Head: n=390 min=(-0,20,0,40,0,54) max=(0,20,0,86,1,04)
+  dom L Ear: n=32 min=(-0,20,0,75,0,60) max=(-0,08,0,91,0,71)
+  dom R Ear: n=32 min=(0,08,0,75,0,60) max=(0,20,0,91,0,71)
+  dom Jaw: n=198 min=(-0,09,0,41,0,78) max=(0,09,0,49,0,93)
+  dom Eye R: n=16 min=(0,06,0,68,0,76) max=(0,10,0,71,0,78)
+  dom Eye L: n=16 min=(-0,10,0,68,0,76) max=(-0,06,0,71,0,78)
+  dom L Clavicle: n=34 min=(-0,27,0,34,0,14) max=(-0,11,0,63,0,43)
+  dom L UpperArm: n=22 min=(-0,23,0,21,0,16) max=(-0,14,0,33,0,30)
+  dom L Forearm: n=24 min=(-0,21,0,08,0,21) max=(-0,16,0,19,0,28)
+  dom L Hand: n=23 min=(-0,21,0,03,0,22) max=(-0,17,0,09,0,27)
+  dom L Finger0: n=31 min=(-0,21,0,00,0,23) max=(-0,16,0,05,0,31)
+  dom R Clavicle: n=32 min=(0,11,0,34,0,14) max=(0,27,0,63,0,40)
+  dom R UpperArm: n=23 min=(0,14,0,21,0,16) max=(0,23,0,35,0,32)
+  dom R Forearm: n=24 min=(0,16,0,08,0,21) max=(0,21,0,19,0,28)
+  dom R Hand: n=23 min=(0,17,0,03,0,22) max=(0,21,0,09,0,27)
+  dom R Finger0: n=31 min=(0,16,0,00,0,23) max=(0,21,0,05,0,31)
+  dom L Thigh: n=36 min=(-0,24,0,41,-0,59) max=(-0,05,0,92,-0,13)
+  dom L Calf: n=15 min=(-0,23,0,28,-0,52) max=(-0,11,0,35,-0,34)
+  dom L HorseLink: n=14 min=(-0,19,0,10,-0,51) max=(-0,14,0,22,-0,45)
+  dom L Foot: n=11 min=(-0,18,0,06,-0,50) max=(-0,14,0,06,-0,42)
+  dom L Toe0: n=31 min=(-0,20,0,00,-0,47) max=(-0,13,0,04,-0,38)
+  dom R Thigh: n=36 min=(0,05,0,41,-0,59) max=(0,24,0,92,-0,13)
+  dom R Calf: n=15 min=(0,11,0,28,-0,52) max=(0,23,0,35,-0,34)
+  dom R HorseLink: n=14 min=(0,14,0,10,-0,51) max=(0,19,0,22,-0,45)
+  dom R Foot: n=11 min=(0,14,0,06,-0,50) max=(0,18,0,06,-0,42)
+  dom R Toe0: n=31 min=(0,13,0,00,-0,47) max=(0,20,0,04,-0,38)
+  dom Tail01: n=24 min=(-0,02,0,68,-0,62) max=(0,02,0,80,-0,58)
+  dom Tail02: n=10 min=(-0,01,0,52,-0,62) max=(0,01,0,62,-0,59)
+  dom Tail03: n=16 min=(-0,02,0,32,-0,61) max=(0,02,0,43,-0,57)
+DEATH vfx_boar_death enabled=True inheritScale=False scale=False attach=False
+DEATH boar_ragdoll enabled=True inheritScale=False scale=False attach=False
+  ragdoll comps [Transform,Ragdoll,ZNetView,LODGroup]
+  rend Fangs 001 SkinnedMeshRenderer mats=Material #879
+  rend Fangs 002 MeshRenderer mats=Material #879
+  rend Fangs 003 SkinnedMeshRenderer mats=Material #879
+  rend Fangs 004 SkinnedMeshRenderer mats=Material #879
+  rend Fangs 005 SkinnedMeshRenderer mats=Material #879
+  rend Fangs 006 SkinnedMeshRenderer mats=Material #879
+  rend Poly Art Boar SkinnedMeshRenderer mats=Boar Skin Valheim
+  joint L Calf -> Pelvis auto=True
+  joint L HorseLink -> L Calf auto=True
+  joint R Calf -> Pelvis auto=True
+  joint R HorseLink -> R Calf auto=True
+  joint Spine1 -> Pelvis auto=True
+  joint L UpperArm -> Spine1 auto=True
+  joint L Forearm -> L UpperArm auto=True
+  joint Head -> Spine1 auto=True
+  joint R UpperArm -> Spine1 auto=True
+  joint R Forearm -> R UpperArm auto=True
+  body Pelvis mass=1,5625
+  body L Calf mass=0,9375
+  body L HorseLink mass=0,9375
+  body R Calf mass=0,9375
+  body R HorseLink mass=0,9375
+  body Spine1 mass=1,5625
+  body L UpperArm mass=0,625
+  body L Forearm mass=0,625
+  body Head mass=0,625
+  body R UpperArm mass=0,625
+  body R Forearm mass=0,625
+  rt boar_ragdoll (0,000,0,000,0,000)
+  rt CG (0,000,0,809,-0,362)
+  rt Pelvis (0,000,0,809,-0,362)
+  rt L Thigh (-0,146,0,809,-0,362)
+  rt L Calf (-0,155,0,465,-0,350)
+  rt L HorseLink (-0,156,0,294,-0,473)
+  rt L Foot (-0,160,0,112,-0,476)
+  rt L Toe0 (-0,161,0,060,-0,461)
+  rt L Toe0_end (-0,159,0,060,-0,408)
+  rt R Thigh (0,146,0,809,-0,362)
+  rt R Calf (0,155,0,465,-0,350)
+  rt R HorseLink (0,156,0,294,-0,473)
+  rt R Foot (0,160,0,112,-0,476)
+  rt R Toe0 (0,161,0,060,-0,461)
+  rt R Toe0_end (0,159,0,060,-0,408)
+  rt Spine (0,000,0,775,-0,323)
+  rt Spine1 (0,000,0,732,-0,081)
+  rt Spine2 (0,000,0,737,0,165)
+  rt L Clavicle (-0,148,0,798,0,261)
+  rt L UpperArm (-0,185,0,324,0,243)
+  rt L Forearm (-0,185,0,184,0,242)
+  rt L Hand (-0,184,0,077,0,241)
+  rt L Finger0 (-0,183,0,038,0,254)
+  rt L Finger0_end (-0,183,0,040,0,296)
+  rt Neck (0,000,0,672,0,412)
+  rt Head (0,000,0,677,0,559)
+  rt Eye L (-0,074,0,693,0,772)
+  rt Eye L_end (-0,087,0,483,0,711)
+  rt Eye R (0,074,0,693,0,772)
+  rt Eye R_end (0,062,0,904,0,834)
+  rt Jaw (0,000,0,485,0,759)
+  rt Jaw_end (0,000,0,283,0,672)
+  rt L Ear (-0,108,0,774,0,672)
+  rt L Ear_end (0,061,0,855,0,559)
+  rt R Ear (0,108,0,774,0,672)
+  rt R Ear_end (-0,053,0,848,0,543)
+  rt R Clavicle (0,148,0,798,0,261)
+  rt R UpperArm (0,185,0,324,0,243)
+  rt R Forearm (0,185,0,184,0,242)
+  rt R Hand (0,184,0,077,0,241)
+  rt R Finger0 (0,183,0,038,0,254)
+  rt R Finger0_end (0,183,0,040,0,296)
+  rt Tail01 (0,000,0,806,-0,586)
+  rt Tail02 (0,000,0,645,-0,611)
+  rt Tail03 (0,000,0,483,-0,592)
+  rt Tail03_end (0,000,0,482,-0,755)
+  rt Fangs 001 (0,000,0,458,0,853)
+  rt Fangs 002 (0,000,0,455,0,899)
+  rt Fangs 003 (0,000,0,458,0,853)
+  rt Fangs 004 (0,000,0,458,0,853)
+  rt Fangs 005 (0,000,0,458,0,853)
+  rt Fangs 006 (0,000,0,458,0,853)
+  rt Poly Art Boar (0,000,0,000,0,000)
+DEATH sfx_boar_death enabled=True inheritScale=False scale=False attach=False
